@@ -1,0 +1,6 @@
+fastmcp
+langchain
+faiss-cpu
+PyPDF2
+python-dotenv
+openai
